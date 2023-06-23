@@ -8,13 +8,13 @@ Required assets:
 
 # Folder Structure for a project
 
-
+```
 projects/your_project
 ├── assets/img/screenshots/screenshot_1.webp
 ├── assets/img/app_icon.webp
 ├── assets/img/banner.webp
 ├── info.json
-
+```
 
 The easiest to get the right images is use the public images from the playstore.
 
@@ -24,7 +24,7 @@ This JSON object is structured as follows:
 
 ## Example
 
-
+```
 {
     "name": "My App",
     "description": "This is an awesome company!",
@@ -44,7 +44,7 @@ This JSON object is structured as follows:
         "demoYouTubeVideo": "https://youtube.com/myappdemo"
     }
 }
-
+```
 
 ## Properties
 
