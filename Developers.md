@@ -17,8 +17,7 @@ developers/your_github_username
 This JSON object is structured as follows:
 
 ## Example
-
-
+```
 {
     "githubUserName": "my-github-user-name",
     "name": "My Full Name",
@@ -29,7 +28,7 @@ This JSON object is structured as follows:
         "freelanceWebsite": "https://my-freelance-website.com",
     }
 }
-
+```
 
 ## Properties
 
