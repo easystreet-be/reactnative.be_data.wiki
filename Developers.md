@@ -7,10 +7,10 @@ Assets will be use to populate the UI
 No Required assets
 
 ## Folder Structure for a project
-
+```
 developers/your_github_username
 ├── info.json
-
+```
 
 # JSON Documentation
 
