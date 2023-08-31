@@ -98,30 +98,30 @@ This JSON object is structured as follows:
 
 #### `appstore`
 
-- Data type: string or null
+- Data type: string (optional)
 - Description: Represents the link to the application's listing on the Apple App Store or null if not available.
 - Constraints: None.
 
 #### `playstore`
 
-- Data type: string or null
+- Data type: string (optional)
 - Description: Represents the link to the application's listing on the Google Play Store or null if not available.
 - Constraints: None.
 
 #### `website`
 
-- Data type: string or null
+- Data type: string (optional)
 - Description: Represents the link to the application's website or null if not available.
 - Constraints: None.
 
 #### `youTube`
 
-- Data type: string or null
+- Data type: string (optional)
 - Description: Represents the link to the application's YouTube page or null if not available.
 - Constraints: None.
 
 #### `demoYouTubeVideo`
 
-- Data type: string or null
+- Data type: string (optional)
 - Description: Represents the link to a demo video of the application on YouTube or null if not available.
 - Constraints: None.
