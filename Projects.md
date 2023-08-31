@@ -9,7 +9,7 @@ Required assets:
 # Folder Structure for a project
 
 ```
-projects/your_project
+projects/My App
 ├── assets/img/screenshots/screenshot_1.webp
 ├── assets/img/app_icon.webp
 ├── assets/img/banner.webp
