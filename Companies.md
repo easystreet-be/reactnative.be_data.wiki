@@ -7,7 +7,7 @@ Required assets:
 
 # Folder Structure for a company
 ```
-companies/your_company_name
+companies/My Company
 ├── assets/img/logo.webp
 ├── (assets/img/logo.svg)
 ├── info.json
@@ -19,7 +19,7 @@ This JSON object is structured as follows:
 ## Example
 ```
 {
-    "name": "Example Company",
+    "name": "My Company",
     "description": "This is an example company description.",
     "useLogoInsteadOfTextTitle": false,
     "links": {
