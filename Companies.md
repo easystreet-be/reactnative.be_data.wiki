@@ -8,10 +8,11 @@ Required assets:
 # Folder Structure for a company
 ```
 companies/My Company
-├── assets/img/logo.webp
-├── (assets/img/logo.svg)
+├── assets/img/logo.(webp|svg)
 ├── info.json
 ```
+
+⚠️ Logo's on this website are best displayed in light colors. If your company uses a black logo, please consider providing us with an inverted logo.
 
 # Json Documentation
 This JSON object is structured as follows:
